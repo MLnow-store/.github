@@ -19,4 +19,4 @@ We build furnished interiors, buildings and scripts for RedM roleplay servers. M
 
 Product notes, installation pointers and release announcements live in [MLnow-store/mlnow](https://github.com/MLnow-store/mlnow).
 
-<sub>Krokodll, technical lead. MLnow is not approved, sponsored, or endorsed by Rockstar Games.</sub>
+<sub>The MLnow team. MLnow is not approved, sponsored, or endorsed by Rockstar Games.</sub>
