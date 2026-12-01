@@ -1,19 +1,22 @@
-<p align="center">
+<div align="center">
+
+<a href="https://mlnow.store">
   <img src="mlnow-logo.png" alt="MLnow" width="280">
-</p>
+</a>
 
-<h3 align="center">MLOs and scripts for RedM servers</h3>
+### MLOs and scripts for RedM servers.
 
-<p align="center">
-  <a href="https://mlnow.store">mlnow.store</a> (launching soon) · <a href="https://github.com/MLnow-store/mlnow">Announcements and product notes</a>
-</p>
+[![Website](https://img.shields.io/badge/mlnow.store-launching%20soon-d4fa38?style=flat-square&labelColor=101113)](https://mlnow.store)
+[![Announcements](https://img.shields.io/badge/announcements-GitHub%20Discussions-f7f7f4?style=flat-square&labelColor=101113)](https://github.com/MLnow-store/mlnow/discussions)
 
-MLnow is an independent studio building MLOs (furnished interiors and buildings) and scripts for RedM roleplay servers. Most bases are free; paid DLC extend them.
+</div>
 
-- **Delivery:** Cfx.re Asset Escrow, through Tebex (Merchant of Record).
-- **Transparency:** every product page shows measured figures (files, size, texture budget) and its version history.
-- **First release:** MLnow Journalist, a furnished newspaper office in Saint-Denis (free).
+We build furnished interiors, buildings and scripts for RedM roleplay servers. Most bases are free; paid DLC extend them, sold alone or in a bundle.
 
-**FR —** MLnow crée des MLO (intérieurs meublés, bâtiments) et des scripts pour les serveurs RedM. La plupart des bases sont gratuites, des DLC payants les complètent. Livraison par Cfx.re Asset Escrow via Tebex.
+- **Delivery** through Cfx.re Asset Escrow, via Tebex.
+- **Measured, not estimated:** every product page shows its streamed files, size and texture budget.
+- **First release:** MLnow Journalist, a furnished newspaper office in Saint-Denis, free.
 
-<sub>MLnow is not approved, sponsored, or endorsed by Rockstar Games. Red Dead Redemption 2 is a trademark of Rockstar Games.</sub>
+Product notes, installation pointers and release announcements live in [MLnow-store/mlnow](https://github.com/MLnow-store/mlnow).
+
+<sub>Krokodll, technical lead. MLnow is not approved, sponsored, or endorsed by Rockstar Games.</sub>
